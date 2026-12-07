@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Pitch — Mini Soccer Clash</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="scoreboard">
+    <div class="team red">CORAL REDS</div>
+    <div class="score"><span id="red-score">0</span> - <span id="blue-score">0</span></div>
+    <div id="clock-box">⏱ <span id="clock">00:00</span></div>
+    <div class="team blue">AZURE BLUES</div>
+  </div>
+  <div id="hud">
+    <span>SPRINT STAMINA</span>
+    <div id="stamina-track"><div id="stamina-fill"></div></div>
+    <button id="mute-btn" type="button">🔊 SOUND ON</button>
+    <button id="pause-btn" type="button">⏸ PAUSE (P)</button>
+    <span>WASD / Arrows move · J pass · K shoot · Shift sprint · L switch · M mute</span>
+  </div>
+  <div id="stage">
+    <canvas id="game" width="1050" height="640"></canvas>
+    <div id="banner"></div>
+    <div id="flash"></div>
+    <div id="paused-label">⏸ PAUSED — press P to resume</div>
+    <div id="title-screen" class="overlay show">
+      <h1>⚽ POCKET PITCH</h1>
+      <h2>Mini Soccer Clash</h2>
+      <p>5-a-side arcade soccer. You are the CORAL REDS — beat the AZURE BLUES in a 3-minute match!<br>
+      Move: WASD or Arrow Keys · Pass: J / Z · Shoot: K / X<br>
+      Sprint: Shift (watch stamina) · Switch player: L / C · Pause: P · Mute: M</p>
+      <button id="play-btn" type="button">▶ PLAY MATCH</button>
+    </div>
+    <div id="fulltime-screen" class="overlay">
+      <h1>FULL TIME</h1>
+      <h2 id="fulltime-text">FULL TIME</h2>
+      <p>The 3 minutes are up. Thanks for playing Pocket Pitch!</p>
+      <button id="again-btn" type="button">↻ PLAY AGAIN</button>
+    </div>
+  </div>
+  <div class="controls-help">Score in the far goal, win the ball back with paired pressing, and protect your lead until the clock runs out.</div>
+</div>
+<script src="js/pitch.js"></script>
+<script src="js/players.js"></script>
+<script src="js/ball.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/match.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
